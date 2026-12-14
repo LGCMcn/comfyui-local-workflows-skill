@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local ComfyUI Workflows / 本地 ComfyUI 工作流"
+  short_description: "Run existing local ComfyUI workflows / 运行本地现成工作流"
+  default_prompt: "Use $comfyui-local-workflows to find and run a suitable existing local ComfyUI workflow for my request. / 使用 $comfyui-local-workflows 查找并运行适合本请求的本地现成 ComfyUI 工作流。"
